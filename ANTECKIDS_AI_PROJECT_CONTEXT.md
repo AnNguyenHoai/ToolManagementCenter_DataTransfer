@@ -525,3 +525,20 @@ For every task:
 
 ---
 **End of AI handoff.** For implementation, always return to the exact source files, current Issue and approved specification; this document is an accelerator, not permission to infer missing contracts.
+
+---
+
+## 16. Extended AI Knowledge Base
+
+The following companion documents split high-value context into focused references. Read the main handoff first, then open the companion document relevant to the task:
+
+| Document | Use it for |
+|---|---|
+| [MODULE_MAP.md](MODULE_MAP.md) | Package ownership, workspace boundaries, dependency direction and code entry points |
+| [BUSINESS_RULES.md](BUSINESS_RULES.md) | Student, Class, Enrollment, Attendance, Tuition, Finance and security invariants |
+| [DATA_FLOW.md](DATA_FLOW.md) | Startup, read/write, tuition/finance, Git synchronization and failure flows |
+| [PLATFORM_STATE_MACHINE.md](PLATFORM_STATE_MACHINE.md) | Application lifecycle, READ/WRITE arbitration, Finish Editing and Recovery states |
+| [TEST_MAP.md](TEST_MAP.md) | Domain regression coverage, architecture tests, migration checks and Windows UAT |
+
+**Knowledge-base maintenance rule:** all five companion documents share the same source baseline as this handoff unless their headers explicitly state otherwise. They are curated navigation/contract summaries, not replacements for current source, approved specifications, issue acceptance criteria or CI/UAT evidence. When the source repository advances, revalidate each affected section and update the baseline; do not merely change the commit SHA.
+
